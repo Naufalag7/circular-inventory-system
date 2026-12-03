@@ -1,1 +1,9 @@
-ini
+# Build output
+build/
+
+# Executable files
+*.exe
+
+# VS Code configurations
+.vscode/*
+!.vscode/launch.json
