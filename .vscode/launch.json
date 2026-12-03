@@ -10,7 +10,7 @@
       "externalConsole": false,
       "avoidWindowsConsoleRedirection": true,
       "cwd": "${workspaceFolder}",
-      "program": "${workspaceFolder}/build/Debug/outDebug.exe",
+      "program": "${workspaceFolder}/backend/build/Debug/outDebug.exe",
       "MIMode": "gdb",
       "setupCommands": [
         {
