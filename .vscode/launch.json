@@ -7,11 +7,11 @@
       "request": "launch",
       "args": [],
       "stopAtEntry": false,
-      "externalConsole": false,
-      "avoidWindowsConsoleRedirection": true,
-      "cwd": "${workspaceFolder}",
-      "program": "${workspaceFolder}/backend/build/Debug/outDebug.exe",
+      "externalConsole": true,
+      "cwd": "d:/Documents/Assignments/College Assignments/Subject/Semester III/Data Structure/Final Project/circular-inventory-system/frontend/src/components",
+      "program": "d:/Documents/Assignments/College Assignments/Subject/Semester III/Data Structure/Final Project/circular-inventory-system/frontend/src/components/build/Debug/outDebug",
       "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
       "setupCommands": [
         {
           "description": "Enable pretty-printing for gdb",
